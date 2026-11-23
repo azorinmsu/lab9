@@ -1,0 +1,17 @@
+.venv/
+server/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.godot/
+server/data/*.sqlite3
+*.sqlite3
+htmlcov/
+.coverage
+coverage.xml
+teacher/
+.worktrees/
+.tools/
+*.log
+.DS_Store
